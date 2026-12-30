@@ -2,8 +2,7 @@
 
 ## Company
 
-<!-- TODO: Fill after research -->
-Treford: [one-line summary to add after research]
+Treford (treford.africa) trains non-engineering tech talent (product, marketing, design, fintech) for global opportunities through 100+ self-paced courses and live cohort-based bootcamps, with 25K+ professionals trained across 20+ countries. The Business Suite is the B2B arm: a managed upskilling portal for companies, starting at 10 seats, with admin dashboard and L&D reporting. Sources: treford.africa, live.treford.africa (2026-11-21).
 
 ## How This Folder Works
 
