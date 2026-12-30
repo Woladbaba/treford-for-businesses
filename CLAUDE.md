@@ -8,9 +8,17 @@ Treford (treford.africa) trains non-engineering tech talent (product, marketing,
 
 - `context/icp/` — Ideal Customer Profile docs (firmographics, personas, pain points). Read before writing any outbound copy or campaign brief.
 - `context/positioning/` — Positioning canvases, competitive comparisons, value props. Read before creating landing pages or pitch decks.
+  - `positioning.md` — Category, target customer, alternatives, unique value, proof, positioning statement.
+  - `value-proposition.md` — Per-persona JTBD, pain, gain, and proof.
+  - `competitors.md` — Competitor table, where Treford wins, where it loses, how to respond.
 - `context/messaging/` — Messaging frameworks, taglines, proof points. Read before writing any customer-facing copy.
+  - `messaging.md` — Core message, four pillars with proof points, angle per persona, words to use and avoid.
+  - `facts.md` — Authorized claims, banned angles, CTA ladder. The copy facts gate.
 - `context/brand-kit/` — Voice guidelines, tone rules, visual identity notes. Read before producing any creative asset.
-- `context/docs/research/` — Raw research notes, interview transcripts, market data. Read when building or updating any context doc.
+  - `brand.md` — Tone of voice, key phrases from Treford's own copy, naming conventions.
+- `context/docs/` — Research and evidence.
+  - `research/treford-website-research.md` — Raw research from treford.africa and live.treford.africa.
+  - `case-studies.md` — Customer stories found (currently: none). Documents what exists and what is missing.
 - `knowledge-base/playbooks/` — Step-by-step GTM playbooks (outbound, inbound, launch). Read before executing any campaign.
 - `knowledge-base/learnings/` — Post-mortems, experiment results, what-worked notes. Read when planning new experiments.
 - `meetings/` — Meeting notes and action items. Read for decisions and commitments made.
